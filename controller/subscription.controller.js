@@ -4,7 +4,6 @@ import { SERVER_URL } from '../config/env.js'
 
 
 
-//const SERVER_URL = process.env.SERVER_URL || 'http://localhost:3000';
 
 export const createSubscription = async(req, res, next) => {
     try {
