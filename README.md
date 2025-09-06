@@ -1,2 +1,3 @@
-# my_MERN_projects
+# Subscription Tracking App
+
 deployed projects
