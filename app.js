@@ -14,9 +14,9 @@ import workflowRouter from './routes/workflow.routes.js';
 const app = express();
 
 app.use(morgan('dev'));
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
-app.use(cookieParser());
+app.use(express.json()); //this allows your app to handle lson data sent in request or api calls
+app.use(express.urlencoded({ extended: true }));//this helps us to process the formed data by html form to simple format
+app.use(cookieParser());//reeds cookies from incoming request so our app can store user data
 app.use(arcjetMiddleware);
 
 
